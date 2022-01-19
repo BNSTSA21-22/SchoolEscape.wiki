@@ -1,3 +1,4 @@
+# Sprite Sources
 ### Players
 [Male Character](https://assetstore.unity.com/packages/2d/characters/skater-boy-character-137207)
 
@@ -17,3 +18,11 @@
 [Locker Room](https://in.pinterest.com/pin/769623023810321487/)
 
 [Nurse's Office](https://in.pinterest.com/pin/560557484874830487/)
+
+# Spending Log
+* Skater Boy - $9.99
+* Skater Girl - 9.99
+* Lunch Lady - 8$
+* Jock - 8$
+* Nurse - 8$
+
